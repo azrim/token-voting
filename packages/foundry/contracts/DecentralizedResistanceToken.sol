@@ -3,7 +3,7 @@ pragma solidity ^0.8.19;
 
 import { ERC20 } from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
 import { Ownable } from "@openzeppelin/contracts/access/Ownable.sol";
-import { console2 } from "../lib/forge-std/src/console2.sol";
+import { console2 } from "forge-std/console2.sol";
 import { Voting } from "./Voting.sol";
 
 contract DecentralizedResistanceToken is ERC20, Ownable(msg.sender) {
